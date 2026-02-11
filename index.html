@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=1.0">
+    <title>뮤자인</title>
+    <!--css-->
+    <link href="css/main.css" rel="stylesheet" type="text/css">
+    <link href="css/font.css" rel="stylesheet" type="text/css">
+    <!--script-->
+    <script src="js/jquery-3.3.1.min.js"></script>
+    <script src="js/circle-progress.js"></script>
+    <script src="js/scrolla.jquery.min.js"></script> <!-- 추가로 걸어주기 -->
+    <script src="js/script_main.js"></script>
+</head>
+
+<body>
+    <div class="wrap">
+        <!-- menuOpen -->
+        <div class="menuOpen">
+            <button class="open"><img src="img/open-icon.png" alt="메뉴열기"></button>
+            <div class="menuWrap">
+                <a href="#" class="close"><img src="img/close.png" alt=""></a>
+                <a href="#" class="close en">close</a>
+                <ul class="tit en animate" data-animate="motion">
+                    <li><a href="#"><span><b>Design</b></span></a></li>
+                    <li><a href="#"><span><b>Capabilities</b></span></a></li>
+                    <li><a href="#"><span><b>Cases</b></span></a></li>
+                    <li><a href="#"><span><b>Contact</b></span></a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- header -->
+        <header>
+            <div class="innerHeader">
+                <h1 class="logo"><a href="index.html"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <path d="M22.9995 4.4906V4.3894C22.9995 3.06977 21.9297 2 20.6101 2C19.2905 2 18.2207 3.06977 18.2207 4.3894V4.4906C18.2207 5.81023 19.2905 6.88 20.6101 6.88C21.9297 6.88 22.9995 5.81023 22.9995 4.4906Z" fill="currentColor"/>
+            <path d="M22.9995 23.6106V10.3894C22.9995 9.06977 21.9297 8 20.6101 8C19.2905 8 18.2207 9.06977 18.2207 10.3894V23.6106C18.2207 24.9302 19.2905 26 20.6101 26C21.9297 26 22.9995 24.9302 22.9995 23.6106Z" fill="currentColor"/>
+            <path d="M14.7147 10.24C13.3835 10.24 12.3044 11.3191 12.3044 12.6503L12.3044 20.9173C12.3044 21.3269 11.9724 21.6589 11.5628 21.6589C11.1532 21.6589 10.8212 21.3269 10.8212 20.9173V18.3126C10.8212 16.9814 9.74203 15.9023 8.41087 15.9023C7.0797 15.9023 6.00057 16.9814 6.00057 18.3126V23.5382C6.00057 24.8978 7.10277 26 8.46241 26H14.6632C16.0228 26 17.125 24.8978 17.125 23.5382L17.125 12.6503C17.125 11.3191 16.0459 10.24 14.7147 10.24Z" fill="currentColor"/>
+            <path d="M8.41029 14.72C9.74146 14.72 10.8206 13.6409 10.8206 12.3097L10.8206 7.07585C10.8206 6.66626 11.1526 6.33422 11.5622 6.33422C11.9718 6.33422 12.3038 6.66626 12.3038 7.07585V7.70044C12.3038 8.45499 12.9155 9.06667 13.6701 9.06667H14.7141C16.0453 9.06667 17.1244 7.98754 17.1244 6.65637V4.46183C17.1244 3.1022 16.0222 2 14.6626 2H8.46184C7.10221 2 6.00001 3.1022 6.00001 4.46183L6 12.3097C6 13.6409 7.07912 14.72 8.41029 14.72Z" fill="currentColor"/>
+          </svg></a></h1>
+                <nav class="mainMenu">
+                    <span class="bar"></span> <!-- 호버시 이동하는 밑줄 -->
+                    <ul class="gnb en">
+                        <li><a href="#">Design</a></li>
+                        <li><a href="#">Capabilities</a></li>
+                        <li><a href="#">Cases</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                    <ul class="sns">
+                        <li><a href="#"><img src="img/sns-icon01.png" alt=""></a></li>
+                        <li><a href="#"><img src="img/sns-icon02.png" alt=""></a></li>
+                        <li><a href="#"><img src="img/sns-icon03.png" alt=""></a></li>
+                        <li><a href="#"><img src="img/sns-icon04.png" alt=""></a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <!-- contents -->
+        <section class="visual"> <!-- 스크롤시 .motion클래스 붙여줌 -->
+            <div class="mainImg"><p class="img animate" data-animate="motion"><img src="img/mainVisual.jpg" alt=""></p></div>
+            <div class="mainTxt">
+                <h2 class="tit en animate" data-animate="motion">
+                    <!-- 타이틀 공통 클래스 -->
+                    <!-- span,b : 줄바꿈과 텍스트애니를 위해 감싸줌 -->
+                    <span class="en_s"><b>Digital experience integrated platform – musign</b></span>
+                    <span><b>Powerful and useful</b></span>
+                    <span class="gray"><b>Musign W. Platform</b></span>
+                </h2>
+                <div class="txt animate" data-animate="motion">
+                    <!-- 텍스트 공통 클래스 -->
+                    <p><b>“브랜드의 가치를 디자인하는 뮤자인은 디지털 아티스트 컴퍼니입니다.”</b></p>
+                    <p><b>우리의 바램은 작품 하나하나에 창조적이고 유니크한 솔루션을 제공하는 것입니다.<br>
+                        고객의 니즈에 따라 커스텀이 자유로우며 고도화된 기능을 자랑하는 플랫폼인 ‘musign W.Platform’<br>
+                        은 뮤자인이 가지고 있는 수많은 노하우의 결과입니다.</b></p>
+                    <p><b><a class="moreBtn" href="#">read more</a></b></p> <!-- 더보기버튼 공통 클래스 -->
+                </div>
+            </div>
+        </section>
+        <section class="Journal">
+            <p class="scroll">scroll</p>
+            <div class="circleBox" data-animate="false">
+                <div class="circle"></div>
+            </div>
+            <div class="inner">
+                <div class="box"> <!-- .box 클래스로 플로트 시켜줌 -->
+                    <p class="img animate" data-animate="motion"><img src="img/img_01.jpg" alt=""></p>
+                </div>
+                <div class="box">
+                    <h2 class="tit en animate" data-animate="motion">
+                        <span class="en_s"><b>we are winner</b></span>
+                        <span><b>Journal</b></span>
+                    </h2>
+                    <ul>
+                        <li>
+                            <h3>17. Jan. 2020</h3>
+                            <p>2019 Award:SPECIALIZED Company Sector Winner!<br>
+                               2019 Award:Health / Medical Sector Winner!<br>
+                               2019 Award:Mid-sized Company Sector Winner!<br>
+                               2019 Award:Beauty Sector Winner!
+                            </p>
+                        </li>
+                        <li>
+                            <h3>20. Nov. 2019</h3>
+                            <p>2019Internet Web-Awards:Web-Advertisement agency sector Winner!<br>
+                               2019Internet Web-Awards:Cosmeticl E-commerce sector Finalist!
+                            </p>
+                        </li>
+                        <li>
+                            <h3>15. Oct. 2019</h3>
+                            <p>2019 Good-design Award Orinbe Package design Winner!</p>
+                        </li>
+                        <li>
+                            <h3>07. Oct. 2019</h3>
+                            <p>2019Internet ECO-Awards:Web-Access Innovation Winner!<br>
+                               2019Internet ECO-Awards:Global business sector Winner!</p>
+                        </li>
+                    </ul>
+                    <a class="moreBtn" href="#">read more</a>
+                </div>
+            </div>
+        </section>
+        <section class="service">
+            <div class="inner">
+                <div class="box">
+                    <h2 class="tit en animate" data-animate="motion">
+                        <span class="en_s"><b>Connected service</b></span>
+                        <span><b>Capabilities</b></span>
+                    </h2>
+                </div>
+                <div class="box">
+                    <div class="txt">
+                        <p>‘뮤자인’은 성공적인 프로젝트 경험을 바탕으로 통찰력 있는 전략 수립과 글로벌 환경에 최적화된 웹사이트 제작 및
+                        운영, 세련된 콘텐츠 디자인 등 다양한 범위에 온라인 인프라를 제공합니다.<br>
+                        우리는 다변화하는 시장 환경을 이끌며 이슈를 넘어 센세이션을 만드는 ‘Total Global Marketing Agency’입니다.</p>
+                        <a class="moreBtn" href="#">read more</a> <!-- 더보기버튼 공통 클래스 -->
+                    </div>
+                    <p class="img animate" data-animate="motion"><img src="img/img_02.jpg" alt=""></p>
+                </div>
+                <div class="box design">
+                    <h2 class="tit en animate" data-animate="motion">
+                        <span><b>BRAND, CUSTOMERS</b></span>
+                        <span><b>EXPERIENCE</b></span>
+                        <span><b>DESIGN</b></span>
+                    </h2>
+                    <a class="moreBtn" href="#">read more</a>
+                    <p class="img animate" data-animate="motion"><img src="img/img_03.jpg" alt=""></p>
+                </div>
+            </div>    
+        </section>
+        <section class="customer">
+            <h2 class="tit en animate" data-animate="motion">
+                <span><b>Every customer gives us new inspiration.</b></span>
+            </h2>
+            <div class="txt">기업의 가치를 효율적으로 전달하기 위해, 혹은 더 많은 사람들에게 브랜드와 제품을 알리기 위해 노력합니다.</div>
+        </section>
+        <section class="team">
+            <div class="circleBox" data-animate="false">
+                <div class="circle"></div>
+            </div>
+            <div class="inner">
+                <div class="box left">
+                    <h2 class="tit en animate" data-animate="motion">
+                        <span class="en_s"><b>are you a digital expert?</b></span>
+                        <span><b>Join our team</b></span>
+                    </h2>
+                    <div class="txt">
+                        <p>각자의 개성이 넘치는 뮤자이너들은 모두 일을 즐기는 스페셜리스트이며, 유머러스한 프로들입니다.<br>
+                        뮤자인의 문은 항상 열려있으니, 언제든 찾아와주세요.</p>
+                    </div>
+                    <a class="moreBtn" href="#">read more</a>
+                    <p class="img animate" data-animate="motion"><img src="img/img_05.jpg" alt=""></p>
+                </div>
+                <div class="box">
+                    <p class="img animate" data-animate="motion"><img src="img/img_06.jpg" alt=""></p>
+                    <h2 class="tit en animate" data-animate="motion">
+                        <span class="en_s"><b>Say hello</b></span>
+                        <span><b>Inquiry now</b></span>
+                    </h2>
+                    <div class="txt">
+                        <p>각 분야의 전문가들과 함께하세요! 브랜드의 영향력은 곧 비즈니스의 경쟁력입니다.<br>
+                        Our doors are always open, so come anytime.</p>
+                    </div>
+                    <a class="moreBtn" href="#">read more</a>
+                </div>
+            </div>
+        </section>
+        <!-- footer -->
+        <footer>
+            <div class="top"> 
+                <h2 class="tit en animate" data-animate="motion">
+                <span><b>musigned by musign</b></span>
+                </h2>
+            </div>
+            <div class="bottom en">
+                <ul>
+                    <li>MUSIGN<br>DIGITAL EXPERIENCE<br>PLATFORM</li>
+                    <li>
+                        <b>Address</b><br>
+                        9F, 5F, 156 Seongan-ro<br>
+                        Gangdong-gu, Seoul,<br>
+                        Korea
+                    </li>
+                    <li>
+                        <b>Contacts</b><br>
+                        <b>T</b> 02 123 4567<br>
+                        <b>T</b> 070 123 4567<br>
+                        <b>E</b> hi@musign.net
+                    </li>
+                    <li>
+                        <b>SNS</b><br>
+                        Behance<br>
+                        Facebook<br>
+                        Instagram<br>
+                        Blog
+                    </li>
+                </ul>
+                
+            </div>
+        </footer>
+    </div><!-- //wrap -->
+</body>
+
+</html>
